@@ -76,8 +76,38 @@ GFS 논문
 크롤링(어제 데이터)
 - SNS, 기사
 
+실습
+클라우드 서버 접속
+원격접속허용 설정 : service vncserver start
+Ultra vnc viewer 설치 및 실행으로 원격접속
+클라우드 데라 -> 퀵스타터 설치 확인 (기본 hadoop, hive, hbase 이 설치 되어 있음)
+터미널 실행
+하둡 실행 및 명령어 확인
+
+클라이언트에서 hadoop fs 설치 하여 데이터를 올림
+site.xml에서 name node의 ip, port 설정
+
+
 # 4. 실시간 로그/분석 설계
+플럼 -> 카프카 -> 스톰 -> HBase
+
+스톰
+플럼에서 데이터 나눔
+DB에 맞는 형식변환(HBase 테이블 형식에 맞게, MongoDB Json 형식으로 변환)
+DB 저장
+
+보통의 프로젝트 경우 여러개의 NoSQL을 쓰기 때문에 사용하며 한가지만 사용할 경우 필요없다.
+
+HBase(NoSQL) 
+실시간 데이터 적재
+byte, 테이블, 컬럼 정의 (정해진 형식대로)
+
+Mongo DB(NoSQL)
+형식이 없고 JSON
+SNS크로링
+데이터에 맞춰 테이블이 만들어진다.
 
 # 5. 빅데이터 탐색
+
 
 # 6. Hive
